@@ -71,7 +71,7 @@ When your books are a mess, your tax preparer has to sort it out at their rates,
 
 ### Washington taxes run on gross receipts
 
-Washington has no state income tax, but B&O tax is charged on gross receipts, not profit. If your revenue isn't recorded accurately, what you report to the Department of Revenue may not be accurate either. Clean books make your excise returns straightforward and defensible.
+Washington has no state income tax, but B&O tax is charged on gross receipts, not profit. If your revenue isn't recorded accurately, what you report to the Department of Revenue may not be accurate either. Clean books make your excise returns straightforward and defensible. With the [B&O rate changes starting January 1, 2027](/blog/washington-bo-tax-rate-increase-2027), it's a good time to make sure your numbers are right.
 
 ### Lenders, landlords and buyers will ask
 
