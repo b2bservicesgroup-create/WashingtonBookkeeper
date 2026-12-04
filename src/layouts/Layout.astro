@@ -64,6 +64,33 @@ const accountingServiceSchema = {
       gtag('js', new Date());
       gtag('config', 'G-7M490B60G3');
     </script>
+
+    <!-- Meta Pixel -->
+    <script is:inline>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '328268926787055');
+      fbq('track', 'PageView');
+
+      // The intake form and booking page live on Zoho, so track the click that
+      // sends the visitor there: /start = Lead, Zoho Bookings = Schedule.
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a || typeof fbq !== 'function') return;
+        var href = a.getAttribute('href') || '';
+        if (/^\/start\/?(\?|#|$)/.test(href)) fbq('track', 'Lead');
+        else if (href.indexOf('zohobookings.com') !== -1) fbq('track', 'Schedule');
+      });
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=328268926787055&ev=PageView&noscript=1" alt="" />
+    </noscript>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
