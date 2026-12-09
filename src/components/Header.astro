@@ -9,7 +9,7 @@ const navLinks = [
   { href: '/#faq', label: 'FAQ' },
 ];
 
-const bookingURL = 'https://b2bservicesgroup.zohobookings.com/#/b2bservicesgroup';
+const contactURL = '/contact';
 ---
 
 <!-- Top contact bar -->
@@ -36,7 +36,7 @@ const bookingURL = 'https://b2bservicesgroup.zohobookings.com/#/b2bservicesgroup
         <a href={href} class="text-navy no-underline hover:text-accent">{label}</a>
       ))}
       <a
-        href={bookingURL}
+        href={contactURL}
         class="bg-accent text-white no-underline px-5 py-3 rounded-full hover:bg-navy transition-colors"
       >
         Free consultation
@@ -64,7 +64,7 @@ const bookingURL = 'https://b2bservicesgroup.zohobookings.com/#/b2bservicesgroup
         <a href={href} class="text-navy no-underline py-1">{label}</a>
       ))}
       <a
-        href={bookingURL}
+        href={contactURL}
         class="bg-accent text-white no-underline text-center px-5 py-3 rounded-full mt-1"
       >
         Free consultation
