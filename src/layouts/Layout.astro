@@ -1,4 +1,5 @@
 ---
+import HolidayHoursBanner from '../components/HolidayHoursBanner.astro';
 interface Props {
   title: string;
   /** Full <title> override, used verbatim. */
@@ -134,6 +135,7 @@ const accountingServiceSchema = {
     <slot name="head" />
   </head>
   <body class="font-sans antialiased text-ink bg-white text-[17px] md:text-[18px] leading-relaxed">
+    <HolidayHoursBanner />
     <slot />
   </body>
 </html>

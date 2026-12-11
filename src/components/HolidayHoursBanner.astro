@@ -1,0 +1,23 @@
+---
+// 2026 holiday hours notice. Hides itself automatically after the last closure
+// (checked at build time AND in the browser, so it disappears without a rebuild).
+const NOTICE_ENDS = '2027-01-03T00:00:00-08:00'; // first moment the notice is no longer needed (Pacific)
+const expired = new Date() >= new Date(NOTICE_ENDS);
+---
+
+{!expired && (
+  <div id="holiday-hours" data-notice-ends={NOTICE_ENDS} style="background:#004078;color:#fff;font-size:14px;line-height:1.5;">
+    <div style="max-width:72rem;margin:0 auto;padding:10px 24px;text-align:center;">
+      <strong>Holiday hours:</strong>
+      closing at 3 pm on Dec 17, 24 &amp; 31 &middot; closed Dec 18, 19, 25, 26 and Jan 1, 2 &middot; by appointment Dec 21&ndash;31.
+      We'll be back to our regular schedule Monday, Jan 4.
+    </div>
+  </div>
+)}
+
+<script is:inline>
+  (function () {
+    var el = document.getElementById('holiday-hours');
+    if (el && new Date() >= new Date(el.getAttribute('data-notice-ends'))) el.remove();
+  })();
+</script>
