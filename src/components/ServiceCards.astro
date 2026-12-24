@@ -1,0 +1,23 @@
+---
+// Linked cards for the Washington service pages.
+import { servicePages } from '../data/services';
+
+interface Props {
+  /** Slug of the page being viewed, to leave out. */
+  exclude?: string;
+}
+
+const { exclude } = Astro.props;
+const cards = servicePages.filter((s) => s.slug !== exclude);
+---
+
+<div class:list={['grid gap-5 sm:grid-cols-2', cards.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4']}>
+  {cards.map((s) => (
+    <a href={`/services/${s.slug}`} class="group bg-white rounded-[18px] p-7 no-underline flex flex-col gap-3 border border-[#CFE0F7] hover:border-accent transition-colors">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1660D0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={s.icon}></path></svg>
+      <h3 class="font-heading font-bold text-xl text-navy">{s.name}</h3>
+      <p class="text-muted text-base">{s.card}</p>
+      <span class="mt-auto pt-1 text-accent font-bold group-hover:text-navy">About {s.name === 'HR' ? 'HR' : s.name.toLowerCase()} &rarr;</span>
+    </a>
+  ))}
+</div>

@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import OlympiaGraphic from '../../components/OlympiaGraphic.astro';
 import { cityPages, type CityPage } from '../../data/serviceAreas';
 
 export function getStaticPaths() {
@@ -12,7 +13,7 @@ const { page } = Astro.props as { page: CityPage };
 const { city, county, inPerson, slug } = page;
 
 const bookingURL = 'https://b2bservicesgroup.zohobookings.com/#/b2bservicesgroup';
-const b2bCityURL = `https://b2bsolutions.biz/service-areas/${slug}`;
+const hasGraphic = slug === 'olympia-wa';
 const others = cityPages.filter((p) => p.slug !== slug);
 
 const serviceSchema = {
@@ -60,6 +61,7 @@ const faqSchema = {
           <span class="mx-2">›</span>
           <span class="text-navy font-semibold">{city}, WA</span>
         </nav>
+        <div class:list={[hasGraphic && 'grid gap-12 items-center lg:grid-cols-[1.35fr_1fr]']}>
         <div class="max-w-3xl flex flex-col gap-5">
           <div class="text-accent font-bold text-sm tracking-widest uppercase">
             {page.eyebrow} · {county} · {inPerson ? 'In person & remote' : 'Remote service'}
@@ -70,6 +72,8 @@ const faqSchema = {
             <a href={bookingURL} class="bg-accent text-white no-underline font-bold px-7 py-4 rounded-full hover:bg-navy transition-colors">Book a free consultation</a>
             <a href="tel:3605292672" class="bg-white text-navy no-underline font-bold px-7 py-4 rounded-full border-2 border-navy hover:bg-sky2 transition-colors">Call 360-529-2672</a>
           </div>
+        </div>
+        {hasGraphic && <OlympiaGraphic />}
         </div>
       </div>
     </section>
@@ -117,6 +121,26 @@ const faqSchema = {
       </div>
     </section>
 
+    {page.team && (
+      <section class="bg-navy text-white">
+        <div class="max-w-6xl mx-auto px-6 py-14 md:py-20 flex flex-col gap-10">
+          <div class="max-w-3xl flex flex-col gap-4">
+            <h2 class="font-heading font-extrabold text-3xl md:text-[40px] leading-tight">{page.team.heading}</h2>
+            <p class="text-lg text-[#D6E4F5]">{page.team.intro}</p>
+          </div>
+          <div class="grid gap-5 md:grid-cols-3">
+            {page.team.items.map((t) => (
+              <a href={`/services/${t.service}`} class="bg-white/[0.08] border border-white/[0.18] rounded-2xl p-7 flex flex-col gap-3 text-white no-underline hover:bg-white/[0.14] transition-colors">
+                <h3 class="font-heading text-xl">{t.title}</h3>
+                <p class="text-[#D6E4F5] text-base">{t.body}</p>
+                <span class="mt-auto font-bold text-[#8EC2FF]">Learn more &rarr;</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
     <!-- FAQ -->
     <section class="bg-white">
       <div class="max-w-3xl mx-auto px-6 py-14 md:py-24 flex flex-col gap-8">
@@ -130,10 +154,10 @@ const faqSchema = {
           ))}
         </div>
         <p class="text-muted text-base text-center">
-          Need payroll or HR in {city}? See <a href={b2bCityURL} class="text-accent font-semibold">payroll and HR for {city} employers</a> at B2B Solutions.
+          Need more than bookkeeping in {city}? We also offer <a href="/services/payroll" class="text-accent font-semibold">payroll</a>, <a href="/services/hr" class="text-accent font-semibold">HR</a> and <a href="/services/admin-support" class="text-accent font-semibold">admin support</a>.
         </p>
         <div class="text-sm text-muted border-t border-[#E3ECF7] pt-6">
-          <p class="mb-2">Local rules checked October 2026. Rules change — confirm with the city or the Department of Revenue before acting. We don't prepare tax returns.</p>
+          <p class="mb-2">Local rules checked October 2026. Rules change — confirm with the city or the Department of Revenue before acting. We don't prepare income tax returns.</p>
           <ul class="list-none p-0 m-0 flex flex-col gap-1">
             {page.sources.map((s) => (
               <li><a href={s.url} class="text-muted underline hover:text-accent" rel="noopener">{s.label}</a></li>

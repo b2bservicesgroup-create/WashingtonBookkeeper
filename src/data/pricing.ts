@@ -29,6 +29,7 @@ export const plans: Plan[] = [
     tagline: 'Growing businesses with moderate activity',
     features: [
       '2–3 bank accounts',
+      'State excise, sales tax and city B&O reporting',
       '1–2 credit cards, loans or lines of credit',
       'Loan payments split into principal and interest',
       'Everything in Essentials',
@@ -83,7 +84,7 @@ export const addOns = [
   { name: 'Payroll provider fees (Cascade Payroll or Gusto)', fee: 'Paid to provider' },
   { name: 'Payroll for 6 or more employees', fee: 'HR/Payroll package' },
   { name: 'Catch-up or cleanup bookkeeping', fee: 'Quoted per project' },
-  { name: 'Sales tax filing', fee: 'Quoted' },
+  { name: 'Excise, sales tax and city B&O reporting on Essentials (included from Standard up)', fee: 'Quoted' },
   { name: '1099 preparation', fee: 'Quoted' },
 ];
 
