@@ -106,23 +106,6 @@ The other deductions don't change their rules for a bonus. Social Security, Medi
 
 **A bonus isn't taxed more in the end.** Withholding is an estimate. When the employee files a tax return, a bonus counts as ordinary income along with everything else. If too much was withheld, it comes back as a refund or lowers what they owe.
 
-## One Washington paycheck, start to finish
-
-Here's the same single employee, working 80 hours at $25 an hour in 2027:
-
-| | Amount |
-|---|---|
-| Gross pay | $2,000.00 |
-| Social Security (6.2%) | −$124.00 |
-| Medicare (1.45%) | −$29.00 |
-| Federal income tax | −$153.54 |
-| Paid Leave (employee share) | −$16.97 |
-| WA Cares (0.58%) | −$11.60 |
-| L&I (80 hours at a sample $0.20) | −$16.00 |
-| **Take-home pay** | **$1,648.89** |
-
-The L&I rate is only an example. Yours is on your rate notice.
-
 ## Quick checklist for January
 
 - Update the Paid Leave rate to 1.2% and check the employee share.
