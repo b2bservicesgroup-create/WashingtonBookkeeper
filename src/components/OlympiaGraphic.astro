@@ -1,0 +1,37 @@
+---
+// Original illustration for the Olympia page: Capitol dome, evergreens and Budd Inlet.
+const trees = [[20, 262, 1.1], [58, 268, 0.85], [92, 264, 1], [388, 264, 1], [424, 268, 0.85], [460, 262, 1.1]];
+const columns = [168, 186, 204, 222, 240, 258, 276, 294, 312];
+---
+
+<svg viewBox="0 0 480 360" role="img" aria-label="Illustration of the Capitol dome in Olympia above the water" class="w-full h-auto rounded-[24px]">
+  <rect width="480" height="360" fill="#CFE2FB"></rect>
+  <path d="M0 205 L60 150 L105 185 L150 160 L240 200 L330 150 L385 105 L430 150 L480 130 V300 H0Z" fill="#B4D0F4"></path>
+  <path d="M385 105 L408 128 L396 136 L385 126 L372 137 L362 124Z" fill="#fff"></path>
+  <path d="M0 240 Q120 205 240 222 T480 235 V300 H0Z" fill="#6F9FDB"></path>
+  <g fill="#fff">
+    <rect x="130" y="218" width="220" height="56"></rect>
+    <path d="M155 218 L240 194 L325 218Z"></path>
+    <rect x="196" y="158" width="88" height="42"></rect>
+    <path d="M200 158 C200 108 280 108 280 158Z"></path>
+    <rect x="231" y="98" width="18" height="24"></rect>
+    <path d="M229 98 L240 78 L251 98Z"></path>
+    <rect x="120" y="274" width="240" height="10"></rect>
+  </g>
+  <g fill="#004078">
+    {columns.map((x) => <rect x={x - 3} y="226" width="6" height="44" opacity="0.8"></rect>)}
+    {[206, 220, 234, 248, 262].map((x) => <rect x={x + 2} y="166" width="7" height="26" rx="3.5" opacity="0.8"></rect>)}
+  </g>
+  <g stroke="#9CC3F5" stroke-width="2" fill="none">
+    <path d="M220 156 C220 134 228 122 236 121 M260 156 C260 134 252 122 244 121 M240 156 V121"></path>
+  </g>
+  <g fill="#0B4F8A">
+    {trees.map(([x, y, s]) => (
+      <path transform={`translate(${x} ${y}) scale(${s})`} d="M0 -78 L14 -48 H7 L21 -20 H11 L26 14 H-26 L-11 -20 H-21 L-7 -48 H-14Z"></path>
+    ))}
+  </g>
+  <rect y="278" width="480" height="82" fill="#1660D0"></rect>
+  <g stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <path d="M40 304 H110 M170 298 H300 M360 308 H430 M95 330 H190 M245 326 H330 M385 338 H450"></path>
+  </g>
+</svg>

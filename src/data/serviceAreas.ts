@@ -1,5 +1,4 @@
-// Bookkeeping city pages for WashingtonBookkeeper.com.
-// HR, payroll and Zoho for these cities live on b2bsolutions.biz/service-areas/<slug>.
+// City pages for WashingtonBookkeeper.com. Payroll, HR and admin have their own pages in ./services.ts.
 // Local rules were checked against official sources in October 2026 — see `sources`.
 
 export interface CityPage {
@@ -16,6 +15,8 @@ export interface CityPage {
   intro: string[];
   localRules: { title: string; body: string }[];
   books: { title: string; body: string }[];
+  /** Optional payroll/HR/admin section; links to /services/<service>. */
+  team?: { heading: string; intro: string; items: { service: string; title: string; body: string }[] };
   faqs: { q: string; a: string }[];
   sources: { label: string; url: string }[];
 }
@@ -64,6 +65,16 @@ export const cityPages: CityPage[] = [
         body: 'A reconciled P&L and balance sheet each month, with a plain-language summary.',
       },
     ],
+    team: {
+      heading: 'Got employees in Olympia? We cover that side, too',
+      intro:
+        'The team that keeps your books can also run payroll, handle HR and take on office work. If your crew works in Olympia, Lacey and Tumwater, hours and revenue get tracked together.',
+      items: [
+        { service: 'payroll', title: 'Payroll', body: 'Olympia employers follow the state minimum wage, which rises to $17.73 on January 1, 2027. We run payroll and keep L&I and ESD reports on schedule.' },
+        { service: 'hr', title: 'HR', body: 'State offices, hospitals and schools compete with you for people. A clear handbook and a smooth first day help a small employer look the part.' },
+        { service: 'admin-support', title: 'Admin support', body: 'Scheduling, data entry and paperwork, on-site in Olympia or remotely, for only the hours you need.' },
+      ],
+    },
     faqs: [
       {
         q: 'Can we meet in person in Olympia?',
@@ -74,6 +85,10 @@ export const cityPages: CityPage[] = [
         a: 'Flat monthly plans start at $250 (Essentials), with Standard at $500, Advanced at $750 and Complete at $1,000. The plan depends on how many accounts you run, not where you are.',
       },
       {
+        q: 'Do you serve Lacey, Tumwater and Yelm?',
+        a: 'Yes. We work across Thurston County, in person and remotely.',
+      },
+      {
         q: 'Do you file my Olympia B&O return?',
         a: "We don't prepare tax returns. We give you, or your tax preparer, revenue already broken out by city so the city and state returns are quick and accurate.",
       },
@@ -81,6 +96,7 @@ export const cityPages: CityPage[] = [
     sources: [
       { label: 'Olympia Municipal Code 5.04 (B&O tax)', url: 'https://www.codepublishing.com/WA/Olympia/html/Olympia05/Olympia0504.html' },
       { label: 'Association of Washington Cities — local B&O tax rates (Jan 2026)', url: 'https://wacities.org/docs/default-source/resources/bando-taxes/botaxrates.pdf?sfvrsn=12' },
+      { label: 'L&I — 2027 minimum wage and local rates', url: 'https://www.lni.wa.gov/news-events/article/26-17' },
       { label: 'Washington DOR — Olympia city endorsement', url: 'https://dor.wa.gov/manage-business/city-endorsements/Olympia' },
     ],
   },
