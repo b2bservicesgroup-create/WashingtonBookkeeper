@@ -54,18 +54,18 @@ export const servicePages: ServicePage[] = [
     washington: [
       { title: 'B&O is on gross receipts', body: 'The state taxes what you bring in, by classification, not what you keep. Your income accounts need to be set up that way.' },
       { title: 'Sales tax held separately', body: "Tax you collect isn't income. We keep it as a liability so you know what's yours to spend." },
-      { title: 'City B&O where it applies', body: 'Olympia, Lacey, Tumwater and Tacoma have their own B&O taxes, so we can track revenue by city.' },
+      { title: 'City B&O where it applies', body: 'Olympia, Lacey, Tumwater and Tacoma have their own B&O taxes, so we track revenue by city and file those returns on Standard plans and up.' },
     ],
     pricingHeading: 'Flat plans from $250 a month',
     pricing: [
       'Essentials $250, Standard $500, Advanced $750 and Complete $1,000 a month.',
-      'Standard and up include Washington excise and sales tax reporting.',
+      'Standard and up include state excise, sales tax and city B&O reporting.',
       'Your plan depends on how many accounts you run, not on hours.',
       'Behind on your books? Cleanup is quoted once, as a project.',
     ],
     pricingLink: { label: 'Compare all plans', href: '/pricing' },
     faqs: [
-      { q: 'Do you handle my Washington excise and sales tax reporting?', a: 'Yes, on Standard ($500), Advanced ($750) and Complete ($1,000) plans. On Essentials, we can quote it as an add-on.' },
+      { q: 'Do you handle my excise, sales tax and city B&O reporting?', a: 'Yes, on Standard ($500), Advanced ($750) and Complete ($1,000) plans. On Essentials, we can quote it as an add-on.' },
       { q: 'What do you need from me each month?', a: "Access to your accounts or statements, plus quick answers when we ask about a transaction we don't recognize." },
       { q: 'I only have one bank account. Is this overkill?', a: 'No. The Essentials plan is built for one bank account, one credit card and no loans.' },
       { q: "I'm months behind. Can I still start?", a: 'Yes. We quote the catch-up work as a separate project, then keep you current on a monthly plan.' },

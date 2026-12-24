@@ -90,7 +90,7 @@ export const cityPages: CityPage[] = [
       },
       {
         q: 'Do you file my Olympia B&O return?',
-        a: 'State excise and sales tax reporting is included on Standard ($500) plans and up. For city B&O returns, we give you or your tax preparer revenue already broken out by city.',
+        a: 'Yes. City B&O returns for Olympia, Lacey and Tumwater are included on Standard ($500) plans and up, along with your state excise and sales tax reporting. On Essentials, we can quote it as an add-on.',
       },
     ],
     sources: [
@@ -149,8 +149,12 @@ export const cityPages: CityPage[] = [
         a: "No — Tacoma is a remote service area for us. You send documents to a secure inbox, we reconcile everything monthly, and we talk by phone or video whenever you'd like.",
       },
       {
+        q: 'Do you file my Tacoma B&O return?',
+        a: 'Yes. Tacoma B&O returns are included on Standard ($500) plans and up, along with your state excise and sales tax reporting. On Essentials, we can quote it as an add-on.',
+      },
+      {
         q: 'Is there a small business credit for Tacoma B&O?',
-        a: "Tacoma's return includes a small business credit for businesses located in the city with gross income between $250,001 and $300,000, phasing out as income rises. Your tax preparer applies it; we make sure the income figure behind it is right.",
+        a: "Tacoma's return includes a small business credit for businesses located in the city with gross income between $250,001 and $300,000, phasing out as income rises. We make sure the income figure behind it is right.",
       },
       {
         q: 'How much does bookkeeping cost?',
