@@ -90,7 +90,7 @@ export const cityPages: CityPage[] = [
       },
       {
         q: 'Do you file my Olympia B&O return?',
-        a: "We don't prepare tax returns. We give you, or your tax preparer, revenue already broken out by city so the city and state returns are quick and accurate.",
+        a: 'State excise and sales tax reporting is included on Standard ($500) plans and up. For city B&O returns, we give you or your tax preparer revenue already broken out by city.',
       },
     ],
     sources: [
