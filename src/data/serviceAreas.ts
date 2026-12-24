@@ -1,5 +1,6 @@
 // City pages for WashingtonBookkeeper.com. Payroll, HR and admin have their own pages in ./services.ts.
-// Local rules were checked against official sources in October 2026 — see `sources`.
+// Local rules were checked October to December 2026 — see `sources`. Economy, sales tax rates and
+// local dates are in ./cityDetails.ts.
 
 export interface CityPage {
   slug: string;
@@ -40,11 +41,11 @@ export const cityPages: CityPage[] = [
     localRules: [
       {
         title: 'Olympia city B&O',
-        body: 'Olympia exempts businesses with less than $500,000 a year in Olympia gross receipts from its city B&O tax (Olympia Municipal Code 5.04.060, amended 2025). Above that, you owe the city on top of the state.',
+        body: 'Olympia exempts businesses with less than $500,000 a year in Olympia gross receipts from its city B&O tax (Olympia Municipal Code 5.04.060, amended 2025). You still have to file at least once a year, even when no tax is due.',
       },
       {
         title: 'Lacey and Tumwater have their own',
-        body: 'Lacey and Tumwater also levy city B&O taxes, with far lower thresholds than Olympia. A contractor or service firm working in all three cities can owe in one and not another — only books that track revenue by location show that.',
+        body: 'In Lacey, annual filers owe no tax under $20,000, but still file a return. Tumwater recently extended its B&O tax to services such as IT, web design, advertising and temporary staffing. You can owe in one city and not another, and only books that track revenue by location show it.',
       },
       {
         title: 'City license endorsement',
@@ -87,6 +88,14 @@ export const cityPages: CityPage[] = [
       {
         q: 'Do you serve Lacey, Tumwater and Yelm?',
         a: 'Yes. We work across Thurston County, in person and remotely.',
+      },
+      {
+        q: 'My Olympia sales are under $500,000. Do I still have to file?',
+        a: "Yes. Everyone doing business in Olympia files a city B&O return at least once a year. Under $500,000, the return shows no tax due.",
+      },
+      {
+        q: 'Is there an extra charge for downtown Olympia businesses?',
+        a: "There can be. Downtown has a Parking and Business Improvement Area that charges an assessment to businesses inside its boundaries. We record it as its own expense so you can see it.",
       },
       {
         q: 'Do you file my Olympia B&O return?',
@@ -143,6 +152,15 @@ export const cityPages: CityPage[] = [
         body: 'Income and expenses by property, with license fees and repairs where your tax preparer expects them.',
       },
     ],
+    team: {
+      heading: "Growing past what you can do yourself?",
+      intro: "We support Tacoma employers remotely, with the same team that keeps your books.",
+      items: [
+        { service: 'payroll', title: 'Payroll', body: "Send us hours by email. We run each payroll and keep L&I, ESD, Paid Leave and WA Cares reports on schedule." },
+        { service: 'hr', title: 'HR', body: "You compete for people with hospitals, the port and employers up in King County. Clear policies and a good first week help you keep the ones you hire." },
+        { service: 'admin-support', title: 'Admin support', body: "License renewals, tenant paperwork, data entry and scheduling, handled remotely." },
+      ],
+    },
     faqs: [
       {
         q: 'Do you serve Tacoma in person?',
@@ -151,6 +169,14 @@ export const cityPages: CityPage[] = [
       {
         q: 'Do you file my Tacoma B&O return?',
         a: 'Yes. Tacoma B&O returns are included on Standard ($500) plans and up, along with your state excise and sales tax reporting. On Essentials, we can quote it as an add-on.',
+      },
+      {
+        q: 'I run my business from home in Tacoma. Do I need a license?',
+        a: "Yes. Tacoma requires a Residential Business License for home-based businesses, even if you do the work somewhere else.",
+      },
+      {
+        q: "I'm based outside Tacoma. Do I need a Tacoma license?",
+        a: "Not if you earn less than $4,000 a year in Tacoma. Above that, you register with the city.",
       },
       {
         q: 'Is there a small business credit for Tacoma B&O?',
@@ -209,10 +235,27 @@ export const cityPages: CityPage[] = [
         body: 'Month-over-month comparisons so you can see slow months coming and plan inventory and staffing.',
       },
     ],
+    team: {
+      heading: "Help with the people side of a shop or restaurant",
+      intro: "Retail and food service mean part-time schedules, seasonal hires and turnover. We can take that work on along with your books.",
+      items: [
+        { service: 'payroll', title: 'Payroll', body: "Changing hours, new hires and final checks entered and reviewed every pay period." },
+        { service: 'hr', title: 'HR', body: "Part-time and seasonal staff earn Washington paid sick leave too. We help you track it and put your policies in writing." },
+        { service: 'admin-support', title: 'Admin support', body: "Vendor bills sorted, spreadsheets updated and paperwork cleared, on-site in Centralia or remotely." },
+      ],
+    },
     faqs: [
       {
         q: 'Can you meet us in Centralia?',
         a: 'Yes. Centralia is in our home territory — we meet Lewis County clients in person.',
+      },
+      {
+        q: "What is Centralia's sales tax rate in 2027?",
+        a: "It's 8.5% starting January 1, 2027, up from 8.4%. The location code for your state return is 2101.",
+      },
+      {
+        q: 'Does Centralia have a B&O tax?',
+        a: "No. The city council debated one in late 2026 and passed its budget without it. You still owe the state B&O tax.",
       },
       {
         q: 'Do you work in Square, Toast or Clover?',
@@ -270,10 +313,23 @@ export const cityPages: CityPage[] = [
         body: 'Materials on hand and equipment recorded so your balance sheet reflects what the business owns.',
       },
     ],
+    team: {
+      heading: "Crews, hours and paperwork",
+      intro: "L&I premiums are based on hours and type of work, so a contractor's payroll and job records need to agree. It helps when one team handles both.",
+      items: [
+        { service: 'payroll', title: 'Payroll', body: "Hours tracked by job and work classification, with L&I and ESD reports kept on schedule." },
+        { service: 'hr', title: 'HR', body: "Handbooks, onboarding and new-hire paperwork, so adding a crew member doesn't cost you a day in the office." },
+        { service: 'admin-support', title: 'Admin support', body: "Bid packets, insurance certificates and job files kept organized while you're on the job." },
+      ],
+    },
     faqs: [
       {
         q: 'Can you meet with us in Chehalis?',
         a: 'Yes — at your shop, a job trailer or our Rochester office.',
+      },
+      {
+        q: 'Which sales tax rate do I charge on a job outside Chehalis?',
+        a: "The rate where the work is done. A job in Napavine is 8.1% and a job in Olympia is 10.01% in early 2027, even though your shop is in Chehalis.",
       },
       {
         q: 'Can you clean up books that are behind?',
@@ -307,7 +363,7 @@ export const cityPages: CityPage[] = [
     localRules: [
       {
         title: 'No city license or city B&O',
-        body: "Rochester isn't an incorporated city, so you need only your Washington state business license and state excise return. If you also sell in Olympia, Tumwater or Centralia, their city rules can still apply.",
+        body: "Rochester isn't an incorporated city, so most businesses need only their Washington state business license and state excise return. A few types, such as secondhand dealers and pet shops, also need a Thurston County license. If you sell in Olympia, Tumwater or Centralia, their city rules can apply too.",
       },
       {
         title: 'Farm sales: wholesale vs. retail',
@@ -332,10 +388,27 @@ export const cityPages: CityPage[] = [
         body: "Each rental tracked on its own, ready for your tax preparer's year-end.",
       },
     ],
+    team: {
+      heading: "Local help beyond the books",
+      intro: "When a family business hires its first employee or runs out of evenings for paperwork, we're right around the corner.",
+      items: [
+        { service: 'payroll', title: 'Payroll', body: "First employee or seasonal help? We get your state accounts in place and run each payroll." },
+        { service: 'hr', title: 'HR', body: "Simple, written policies that fit a business of two or ten, not two hundred." },
+        { service: 'admin-support', title: 'Admin support', body: "Bring us the box of receipts. We sort, scan, file and catch you up." },
+      ],
+    },
     faqs: [
       {
         q: 'Can I come to your office?',
         a: "Yes — we're in Rochester, and we're glad to meet at our office or yours.",
+      },
+      {
+        q: 'Do you serve Grand Mound?',
+        a: "Yes. Grand Mound is right next door, and we meet clients there in person.",
+      },
+      {
+        q: 'Which sales tax rate applies in Rochester?',
+        a: "It depends on the address. In early 2027, unincorporated Thurston County is 8.41% outside the transit district and 9.61% inside it. We confirm yours with the state's lookup tool when we set up your books.",
       },
       {
         q: 'Do you work with small farms?',
