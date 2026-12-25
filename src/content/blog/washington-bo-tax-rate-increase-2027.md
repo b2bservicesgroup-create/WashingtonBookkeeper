@@ -11,6 +11,10 @@ If your business files a Washington excise tax return, a change is coming with y
 
 The increase looks small on paper, a fraction of a percent. But B&O is a tax on **gross receipts**, not profit, so it applies to every dollar that comes in, whether or not you made money on it. Here's what's changing and what to do about it.
 
+## Quick answer: what is the Washington B&O tax rate?
+
+The rate depends on your classification. Most service businesses, including consultants, bookkeepers and other professional services, report under **Service and Other Activities**, which is **1.5%** of gross income if you had less than $1 million in taxable income in that classification the prior year. Higher tiers apply at $1 million and above (1.75%, then 2.1%). **That service rate is not changing on January 1, 2027.** The increase below affects the classifications in the table, which go to a flat 0.5%.
+
 ## Which B&O classifications are increasing?
 
 | B&O classification | Rate through 12/31/2026 | Rate starting 1/1/2027 |
@@ -56,6 +60,8 @@ The changes come from two pieces of legislation passed by the Washington Legisla
 - Make sure whoever files your excise tax return knows about the change.
 
 ## We can help
+
+If your books are behind, your reported B&O income may not match your records. A [bookkeeping cleanup](/bookkeeping-cleanup) includes a check of your books against what you reported to the Department of Revenue.
 
 At B2B Solutions, we handle Washington excise tax filings, bookkeeping and B&O classification questions for small businesses every day. If you're not sure how the 2027 rate change affects you, or you'd rather not deal with My DOR at all, we're happy to take it off your plate. See our [monthly bookkeeping plans](/pricing), [book a free consultation](https://b2bservicesgroup.zohobookings.com/#/b2bservicesgroup), or call us at [360-529-2672](tel:3605292672).
 
